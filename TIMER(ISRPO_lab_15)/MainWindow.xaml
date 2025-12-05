@@ -1,0 +1,27 @@
+﻿<Window x:Class="TIMER_ISRPO_lab_15_.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TIMER_ISRPO_lab_15_"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="470" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="40"/>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="40"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40"/>
+            <RowDefinition/>
+            <RowDefinition Height="40"/>
+        </Grid.RowDefinitions>
+        <Button x:Name="Start" Grid.Column="1" Content="Start" HorizontalAlignment="Left" Height="52" Margin="124,292,0,0" Grid.Row="1" VerticalAlignment="Top" Width="157" Click="Start_Click"/>
+        <Button x:Name="Reset" Grid.Column="1" Content="Reset" HorizontalAlignment="Left" Height="52" Margin="419,292,0,0" Grid.Row="1" VerticalAlignment="Top" Width="159" Click="Reset_Click"/>
+
+        <Label x:Name="Label" Grid.Column="1" FontSize="70" HorizontalContentAlignment="Center" Content="00:00" HorizontalAlignment="Left" Height="109" Margin="162,134,0,0" Grid.Row="1" VerticalAlignment="Top" Width="363"/>
+        <Label Grid.Column="1" FontSize="50" Content="Focus Timer" HorizontalAlignment="Left" Height="65" Margin="202,0,0,0" Grid.Row="1" VerticalAlignment="Top" Width="296"/>
+        <ComboBox x:Name="ComboBox" Grid.Column="1" HorizontalAlignment="Left" Height="37" Margin="578,86,0,0" Grid.Row="1" VerticalAlignment="Top" Width="132"/>
+    </Grid>
+</Window>
